@@ -169,7 +169,7 @@ Blinkit-Sales-Dashboard/
 
 # **👨‍💻 Author**
 
-## **Harshavardhan**
+## **Neeraj Kumar**
 
 - Passionate about Data Analytics, Machine Learning, and Business Intelligence  
 - Skilled in Power BI, Python, SQL, Excel, and Data Visualization  
